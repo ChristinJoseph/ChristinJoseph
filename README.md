@@ -1,28 +1,103 @@
-<h1 align="center">Hi 👋, I'm Christin Kurian Joseph</h1>
-<h3 align="center">A Rookie developer exploring the coding world on my own</h3>
+ <div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=christinjoseph&label=Profile%20views&color=46c874&style=plastic" alt="christinjoseph" /> </p>
+# CHRISTIN JOSEPH
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=christinjoseph" alt="christinjoseph" /></a> </p>
+### Backend Developer · Java & Spring Boot · AI Engineering
 
-- 🔭 I’m currently working on **few personal projects**
+*Building reliable systems. Exploring intelligent solutions.*
 
-- 🌱 I’m currently learning **Backend Development**
+[![GitHub](https://img.shields.io/badge/GitHub-ChristinJoseph-181717?style=for-the-badge&logo=github)](https://github.com/ChristinJoseph)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/christin)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:christin.kjoseph@gmail.com)
 
-- 📫 How to reach me **christin.kjoseph@gmail.com**
+</div>
 
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/christin joseph" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="christin joseph" height="30" width="40" /></a>
-<a href="https://instagram.com/christin._.kj" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="christin._.kj" height="30" width="40" /></a>
-</p>
+## `$ whoami`
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+I'm an Electronics and Computer Engineering graduate with a strong interest in backend engineering, distributed systems, and applied AI.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=christinjoseph&show_icons=true&hide_border=true&locale=en&layout=compact" alt="christinjoseph" /></p>
+I enjoy designing APIs, working with databases, solving engineering problems, and turning ideas into functional software.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=christinjoseph&show_icons=true&theme=tokyonight&title_color=000000&text_color=000000&bg_color=52c02a&hide_border=true&locale=en" alt="christinjoseph" /></p>
+Currently focused on building with **Java, Spring Boot, and AI-powered backend systems.**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=christinjoseph&theme=dark" alt="christinjoseph" /></p>
+```java
+public class Developer {
+
+    String name = "Christin Joseph";
+    String primaryStack = "Java & Spring Boot";
+    String interests = "Backend Engineering | AI";
+    String mindset = "Learn. Build. Break. Improve.";
+
+    public static void main(String[] args) {
+        System.out.println("Always building something new.");
+    }
+}
+```
+
+## `$ tech-stack`
+
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+**Backend & APIs**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
+
+**Databases & Infrastructure**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+**AI / ML & Development Tools**
+
+![Python](https://img.shields.io/badge/Machine_Learning-3776AB?style=flat-square&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+
+## `$ current-focus`
+
+- Building production-style backend applications using Spring Boot.
+- Exploring AI integration, RAG pipelines, and intelligent applications.
+- Learning system design, distributed systems, and backend architecture.
+- Improving problem-solving skills through DSA and SQL.
+
+## `$ github-stats`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ChristinJoseph&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=ChristinJoseph&theme=tokyonight&hide_border=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChristinJoseph&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+## `$ connect`
+
+I'm always open to connecting with developers, collaborating on interesting projects, and discussing backend engineering and AI.
+
+<div align="center">
+
+[LinkedIn](https://linkedin.com/in/christin) · [GitHub](https://github.com/ChristinJoseph) · [Email](mailto:christin.kjoseph@gmail.com)
+
+**"Consistency compounds. Keep building."**
+
+</div>
